@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Haruaki Tamada&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 36, Total Commits  (last year) : 1982, Total PRs: 976, Total Issues: 599, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 36, Total Commits  (last year) : 1982, Total PRs: 976, Total Issues: 600, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 67.10793987917755;
+        stroke-dashoffset: 67.10793984408153;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >599</text>
+      >600</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
