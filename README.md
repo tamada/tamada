@@ -43,6 +43,7 @@
 
 ### Misc
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-tamada-ff6433?logo=Ko-fi)](https://ko-fi.com/tamada)
 [![buy me a coffee](https://img.shields.io/badge/Buy%20me-a%20coffee!-ffdd00?logo=buy%20me%20a%20coffee)](https://www.buymeacoffee.com/KP27ij5)
 [![Homebrew](https://img.shields.io/badge/Homebrew-tamada/tap-FBB040?logo=homebrew)](https://github.com/tamada/homebrew-tap)
 
